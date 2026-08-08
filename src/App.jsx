@@ -106,7 +106,7 @@ export default function App() {
       <aside className="sidebar">
         <div className="brand-header">
           <div className="brand-icon">
-            <Dumbbell size={24} />
+            <img src="/logo.png" alt="Bhati Fitness Logo" className="brand-logo-img" />
           </div>
           <div>
             <div className="brand-title">BHATI FITNESS</div>
